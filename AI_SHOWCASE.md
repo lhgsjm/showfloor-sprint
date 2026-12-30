@@ -1,13 +1,13 @@
 # AI Workflow Showcase
 
-How JetBrains Junie was used to build Showfloor Sprint, logged from
-actual sessions only.
+Junie in this project: one real iteration, two failed attempts, and what
+we did instead. Logged from actual sessions only. Scope note: v0.1, v0.2
+and the final-10-seconds cue were built by yx/Muse, not Junie.
 
 ## Build log
 
 - 2026-12-27 — v0.1 playable core built: single-file offline kart racer
   (attract mode, 90-second races vs 5 AI, drift/boost, local leaderboard).
-  JetBrains IDE/Junie usage for the next iterations: TBD.
 - 2026-12-27 — Junie CLI 26.12.2 (build 4327.12) installed from the
   official JetBrains installer on the development VM and verified with
   `junie --version` / `junie --help`. A first headless run in this project
@@ -21,7 +21,7 @@ actual sessions only.
   with that account, then run the first small iteration and log it here.
 - 2026-12-27 — v0.2 split-screen added by yx/Muse (not Junie): 2-player
   same-screen mode (vertical split, per-player cameras, P1 WASD+Space vs
-  P2 arrows+`.`, 4 AI fill-in, shared timer, both finishing positions on
+  P2 arrows+`.`, 4 AI rivals, shared timer, both finishing positions on
   the results screen), verified headlessly (JS syntax check + stubbed-DOM
   simulation of full 1P and 2P races). Junie remains blocked on account
   authentication; no Junie code changes have been made yet.
@@ -36,14 +36,6 @@ actual sessions only.
   pending here, no Junie-generated changes merged. The owner reports Junie
   is unlocked on their own computer; the first real Junie iteration still
   needs to run (there or via a token for this VM) and be logged here.
-
-## Planned Junie iteration (once authenticated)
-
-- Small, well-scoped polish task reserved for the first Junie session:
-  add a confetti burst + winner spotlight on the results screen (canvas
-  particles only, single-file/offline constraints in `.junie/AGENTS.md`
-  apply), then log the session here with task, files changed and
-  verification. Hosted demo + demo video prep follow after that.
 
 - 2026-12-28 — First authenticated Junie iteration (Junie CLI 26.12.2,
   headless, project guidelines from `.junie/AGENTS.md`). Task given:

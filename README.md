@@ -2,11 +2,18 @@
 
 *a 90-second booth kart GP*
 
+**▶ Play now: <https://lhgsjm.github.io/showfloor-sprint/>**
+
+- **90 seconds** per race, most ground covered wins
+- **1P vs 5 AI, or 2P same-screen split-screen vs 4 AI**
+- **One self-contained `index.html`, fully offline** — no assets, no network
+- Junie evidence: one real iteration, two failed attempts — see [`AI_SHOWCASE.md`](AI_SHOWCASE.md)
+
 A 90-second, booth-ready kart racer built for the Cloud9 x JetBrains
 "Sky's The Limit" Hackathon (Category 3: Event Mini Game).
 
-Designed for event booths: scan-and-play, an attract mode that races itself
-until someone steps up, big UI readable from across the aisle, AI fill-in
+Designed for event booths: walk-up-and-play, an attract mode that races itself
+until someone steps up, big UI readable from across the aisle, AI-controlled
 rivals, a local leaderboard, and keyboard / gamepad / touch input. Play solo
 against 5 AI, or grab a friend for **2-player same-screen split-screen**
 against 4 AI. The whole game is one self-contained `index.html` — no
@@ -48,7 +55,7 @@ carpet are slow — stay on the asphalt. Barriers bounce.
   (`localStorage`), pause/restart, synth sound effects, responsive canvas.
 - **v0.2 split-screen (2026-12-27):** 2-player same-screen mode — vertical
   split, one camera per player, P1 `WASD`+`Space` vs P2 arrows+`.`, 4 AI
-  fill-in, shared 90-second timer/countdown, per-side position/lap/speed
+  rivals, shared 90-second timer/countdown, per-side position/lap/speed
   HUD, results showing both players' finishing positions. 1P, attract
   mode, pause/restart/mute, touch and gamepad unchanged.
 - **v0.2.1 submission pack (2026-12-28):** visual QA at four viewport sizes
@@ -67,7 +74,6 @@ carpet are slow — stay on the asphalt. Barriers bounce.
   each whole second, implemented directly by yx/Muse — Junie was
   attempted twice for this task, authenticated both times, but could not
   reach the model service and made no changes. 28/28 tests pass.
-- Planned next: demo video upload, final polish pass.
 
 ## Development
 
@@ -76,7 +82,7 @@ art, blue/white expo palette, no third-party logos or assets).
 
 JetBrains tooling: Junie CLI was used for one real iteration on
 2026-12-28 (results-screen confetti + champion highlight, `index.html`
-only, 28/28 tests). A second Junie attempt on 2026-12-29 authenticated
+only, 28/28 tests). Junie was attempted twice on 2026-12-29; both attempts authenticated
 but could not reach the model service and changed nothing; that round's
 final-10-seconds cue was implemented directly by yx/Muse. The v0.1 core
 and v0.2 split-screen mode predate Junie use and do not claim it. Full
