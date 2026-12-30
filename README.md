@@ -14,8 +14,9 @@ assets, no network, fully offline.
 
 ## How to play
 
-Open `index.html` in any modern browser (double-click works; `file://` is
-fine), or play the hosted demo (link TBD).
+Play the hosted demo at
+<https://lhgsjm.github.io/showfloor-sprint/>, or open `index.html` in any
+modern browser (double-click works; `file://` is fine).
 
 You have **90 seconds**. Whoever has covered the most ground when the clock
 hits zero wins — laps, position and best lap are tracked live.
@@ -51,29 +52,35 @@ carpet are slow — stay on the asphalt. Barriers bounce.
   HUD, results showing both players' finishing positions. 1P, attract
   mode, pause/restart/mute, touch and gamepad unchanged.
 - **v0.2.1 submission pack (2026-12-28):** visual QA at four viewport sizes
-  (1920×1080 / 1280×720 / 800×600 / mobile portrait; screenshots in
-  `screenshots/`) — fixed split-screen popups being sliced by the divider,
-  P1 speedometer hidden under the mute button, mobile title layout, and
-  position popups now read "2ND!" instead of "P2!". Added
-  `tests/race.test.cjs` (28 headless assertions simulating full 1P/2P
-  races), full MIT `LICENSE`, Devpost copy draft
-  (`submission/DEVPOST.md`), GitHub Pages deploy pack (`demo/`), offline
-  zip, and recorded demo-video B-roll + script (`submission/video/`).
-  `?demo&autopilot` lets the AI drive the player karts (judge/video demo).
-- Planned next: public repo + hosted demo link, demo video upload, a first
-  Junie iteration in a JetBrains IDE (small polish task queued in
-  `AI_SHOWCASE.md`), final polish pass.
+  (1920×1080 / 1280×720 / 800×600 / mobile portrait) — fixed split-screen
+  popups being sliced by the divider, P1 speedometer hidden under the mute
+  button, mobile title layout, and position popups now read "2ND!" instead
+  of "P2!". Added `tests/race.test.cjs` (28 headless assertions simulating
+  full 1P/2P races), full MIT `LICENSE`, and a standalone demo build
+  (`demo/`). `?demo&autopilot` lets the AI drive the player karts
+  (judge/video demo).
+- **Junie iteration (2026-12-28):** first authenticated Junie session
+  (Junie CLI, headless) added the results-screen confetti celebration +
+  champion highlight in `index.html`; Junie ran the suite itself and yx
+  re-ran it after the merge — 28/28 pass. Full log in `AI_SHOWCASE.md`.
+- **Final-10-seconds cue (2026-12-29):** "FINAL 10 SECONDS!" popup + tick
+  each whole second, implemented directly by yx/Muse — Junie was
+  attempted twice for this task, authenticated both times, but could not
+  reach the model service and made no changes. 28/28 tests pass.
+- Planned next: demo video upload, final polish pass.
 
 ## Development
 
 Built as a single dependency-free HTML file (canvas 2D, original code-drawn
 art, blue/white expo palette, no third-party logos or assets).
 
-JetBrains tooling: **TBD** — the plan is to do the remaining development and
-polish in a JetBrains IDE (WebStorm) with Junie, and to document that
-workflow honestly in `AI_SHOWCASE.md` once it has actually happened. The
-v0.1 core and the v0.2 split-screen mode above predate that step (Junie is
-installed but still blocked on account authentication) and do not claim it.
+JetBrains tooling: Junie CLI was used for one real iteration on
+2026-12-28 (results-screen confetti + champion highlight, `index.html`
+only, 28/28 tests). A second Junie attempt on 2026-12-29 authenticated
+but could not reach the model service and changed nothing; that round's
+final-10-seconds cue was implemented directly by yx/Muse. The v0.1 core
+and v0.2 split-screen mode predate Junie use and do not claim it. Full
+session log in `AI_SHOWCASE.md`.
 
 ## License
 
