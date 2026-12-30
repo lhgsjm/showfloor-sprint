@@ -61,3 +61,5 @@ and the final-10-seconds cue were built by yx/Muse, not Junie.
   existing urgent timer styling. `demo/index.html` was re-synced from
   `index.html` (it had lagged behind the 2026-12-28 Junie iteration).
   `node tests/race.test.cjs`: 28 passed, 0 failed.
+
+- 2026-12-30 — Demo video published (1:57, public): https://youtu.be/6NdO1n4Q420

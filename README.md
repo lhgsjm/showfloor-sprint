@@ -2,7 +2,7 @@
 
 *a 90-second booth kart GP*
 
-**▶ Play now: <https://lhgsjm.github.io/showfloor-sprint/>**
+**▶ Play now: <https://lhgsjm.github.io/showfloor-sprint/>** · **▶ Watch the demo video: <https://youtu.be/6NdO1n4Q420>**
 
 - **90 seconds** per race, most ground covered wins
 - **1P vs 5 AI, or 2P same-screen split-screen vs 4 AI**
